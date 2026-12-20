@@ -1,0 +1,15 @@
+*.cs
+*.csproj
+*.sln
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.user
+*.config
+*.xml
+*.env
+work/
+outputs/
+*.bak
